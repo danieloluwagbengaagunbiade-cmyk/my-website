@@ -1,0 +1,10 @@
+{
+  "name": "AD JAMB CBT Practice",
+  "short_name": "AD JAMB CBT",
+  "description": "Free JAMB practice for Science, Arts and Commercial students.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#102a56"
+}
