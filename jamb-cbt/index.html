@@ -45,64 +45,2022 @@ const subjects={
  Commercial:["Use of English","Economics","Commerce","Financial Accounting","Mathematics","Government","Geography"]
 };
 const banks={
- "Use of English":[
- {q:"Choose the word nearest in meaning to “abundant”.",o:["Scarce","Plentiful","Tiny","Empty"],a:1,e:"Abundant means existing in large quantities; plentiful."},
- {q:"Choose the correctly spelt word.",o:["Accomodation","Acommodation","Accommodation","Acommodattion"],a:2,e:"Accommodation is spelt with double c and double m."},
- {q:"Identify the noun in this sentence: “The teacher praised Ada.”",o:["Praised","Teacher","The","Ada's"],a:1,e:"Teacher is a noun; it names a person."}
- ,{"q":"Choose the word opposite in meaning to “hostile”.","o":["Friendly","Angry","Cruel","Harsh"],"a":0,"e":"Hostile means unfriendly; friendly is its opposite."},{"q":"Choose the correct completion: Neither of the boys ____ present.","o":["are","were","is","have"],"a":2,"e":"Neither is treated as singular here, so use “is”."}],
- Biology:[
- {q:"Which organelle is mainly responsible for photosynthesis?",o:["Mitochondrion","Chloroplast","Ribosome","Nucleus"],a:1,e:"Chloroplasts contain chlorophyll and are the site of photosynthesis."},
- {q:"The basic structural and functional unit of life is the ____.",o:["Tissue","Organ","Cell","System"],a:2,e:"The cell is the basic unit of life."},
- {q:"Which blood cells help the body fight infection?",o:["Red blood cells","White blood cells","Platelets","Plasma"],a:1,e:"White blood cells help defend the body against pathogens."}
- ,{"q":"Which part of a plant absorbs most water from the soil?","o":["Leaf","Root hair","Flower","Stem"],"a":1,"e":"Root hairs provide a large surface area for water absorption."},{"q":"The process by which green plants lose water vapour is ____.","o":["Respiration","Transpiration","Germination","Pollination"],"a":1,"e":"Transpiration is the loss of water vapour, mainly through leaf stomata."}],
- Chemistry:[
- {q:"What is the chemical symbol for sodium?",o:["So","S","Na","Sd"],a:2,e:"The chemical symbol for sodium is Na."},
- {q:"A substance with a pH below 7 is generally ____.",o:["Acidic","Alkaline","Neutral","Metallic"],a:0,e:"Values below 7 indicate acidity."},
- {q:"Which particle has a negative electrical charge?",o:["Proton","Neutron","Electron","Nucleus"],a:2,e:"An electron carries a negative charge."}
- ,{"q":"What is the atomic number of an element equal to?","o":["Number of neutrons","Number of protons","Protons plus neutrons","Number of shells"],"a":1,"e":"Atomic number is the number of protons in the nucleus."},{"q":"Which gas is produced when an acid reacts with a carbonate?","o":["Oxygen","Hydrogen","Carbon dioxide","Nitrogen"],"a":2,"e":"Acid-carbonate reactions release carbon dioxide."}],
- Physics:[
- {q:"What is the SI unit of force?",o:["Joule","Watt","Newton","Pascal"],a:2,e:"Force is measured in newtons (N)."},
- {q:"Which instrument measures electric current?",o:["Voltmeter","Ammeter","Barometer","Thermometer"],a:1,e:"An ammeter measures electric current."},
- {q:"The speed of an object is distance divided by ____.",o:["Mass","Time","Force","Energy"],a:1,e:"Speed = distance ÷ time."}
- ,{"q":"Which form of energy is possessed by a moving body?","o":["Potential","Kinetic","Chemical","Nuclear"],"a":1,"e":"Kinetic energy is the energy of motion."},{"q":"The image formed by a plane mirror is ____.","o":["Real and inverted","Virtual and upright","Real and upright","Virtual and inverted"],"a":1,"e":"A plane mirror forms a virtual, upright image."}],
- Mathematics:[
- {q:"What is 15% of 200?",o:["15","20","30","40"],a:2,e:"0.15 × 200 = 30."},
- {q:"Solve: 3x = 21.",o:["6","7","8","9"],a:1,e:"Divide both sides by 3: x = 7."},
- {q:"What is the value of 5²?",o:["10","15","20","25"],a:3,e:"5 squared is 5 × 5 = 25."}
- ,{"q":"Simplify: 2(3 + 4).","o":["10","12","14","16"],"a":2,"e":"First add inside the bracket: 2 × 7 = 14."},{"q":"Find the mean of 2, 4, 6 and 8.","o":["4","5","6","7"],"a":1,"e":"Mean = (2 + 4 + 6 + 8) ÷ 4 = 5."}],
- "Literature-in-English":[
- {q:"A comparison using “like” or “as” is called a ____.",o:["Metaphor","Simile","Irony","Hyperbole"],a:1,e:"A simile compares two things using like or as."},
- {q:"The conversation between characters in a play is called ____.",o:["Dialogue","Soliloquy","Plot","Setting"],a:0,e:"Dialogue is conversation between characters."},
- {q:"The central idea explored in a literary work is its ____.",o:["Theme","Rhyme","Stage","Act"],a:0,e:"The theme is the central idea or message."}
- ,{"q":"A poem of fourteen lines is commonly called a ____.","o":["Ballad","Sonnet","Ode","Elegy"],"a":1,"e":"A sonnet traditionally has fourteen lines."},{"q":"A character who opposes the protagonist is the ____.","o":["Narrator","Antagonist","Chorus","Foil"],"a":1,"e":"The antagonist is the opposing character or force."}],
- Government:[
- {q:"The principle of separation of powers is associated with ____.",o:["Karl Marx","Montesquieu","Adam Smith","Thomas Hobbes"],a:1,e:"Montesquieu is strongly associated with separation of powers."},
- {q:"A system in which citizens choose their leaders through elections is ____.",o:["Monarchy","Democracy","Dictatorship","Oligarchy"],a:1,e:"Democracy involves participation of citizens in government."},
- {q:"The arm of government responsible for interpreting laws is the ____.",o:["Executive","Legislature","Judiciary","Civil service"],a:2,e:"The judiciary interprets laws."}
- ,{"q":"A constitution that is difficult to amend is described as ____.","o":["Flexible","Rigid","Unitary","Federal"],"a":1,"e":"A rigid constitution requires a special procedure for amendment."},{"q":"The right to vote in an election is called ____.","o":["Veto","Franchise","Mandate","Tenure"],"a":1,"e":"Franchise means the right to vote."}],
- Economics:[
- {q:"The basic economic problem caused by limited resources is ____.",o:["Inflation","Scarcity","Deflation","Monopoly"],a:1,e:"Scarcity means resources are limited relative to human wants."},
- {q:"Demand generally increases when price ____ , all else equal.",o:["Rises","Falls","Doubles","Is fixed"],a:1,e:"The law of demand states that quantity demanded generally rises as price falls."},
- {q:"The reward for labour is called ____.",o:["Rent","Interest","Wage","Profit"],a:2,e:"Wages are the reward paid to labour."}
- ,{"q":"A market with only one seller is called ____.","o":["Oligopoly","Monopoly","Perfect competition","Duopoly"],"a":1,"e":"A monopoly has a single supplier of a product with no close substitute."},{"q":"The general rise in prices over time is ____.","o":["Recession","Inflation","Appreciation","Surplus"],"a":1,"e":"Inflation is a sustained increase in the general price level."}],
- Commerce:[
- {q:"The buying and selling of goods and services is called ____.",o:["Production","Trade","Banking","Insurance"],a:1,e:"Trade is the buying and selling of goods and services."},
- {q:"A retailer mainly sells goods to ____.",o:["Manufacturers","Final consumers","Wholesalers","Importers"],a:1,e:"Retailers sell mainly to final consumers."},
- {q:"The document sent by a seller showing goods supplied and the amount due is an ____.",o:["Invoice","Receipt","Cheque","Catalogue"],a:0,e:"An invoice requests payment for goods or services supplied."}
- ,{"q":"The person who buys goods in bulk and sells to retailers is a ____.","o":["Consumer","Wholesaler","Broker","Retailer"],"a":1,"e":"Wholesalers buy in bulk and sell mainly to retailers."},{"q":"A document acknowledging payment received is a ____.","o":["Invoice","Receipt","Order","Debit note"],"a":1,"e":"A receipt confirms that payment has been made."}],
- "Agricultural Science":[{q:"Which of these is a leguminous crop?",o:["Maize","Cowpea","Rice","Cassava"],a:1,e:"Cowpea is a legume."},{q:"The removal of unwanted plants is called ____.",o:["Harvesting","Weeding","Pruning","Thinning"],a:1,e:"Weeding removes unwanted plants."},{q:"Which tool is used for loosening soil?",o:["Cutlass","Hoe","Sickle","Basket"],a:1,e:"A hoe is used for loosening soil."},{"q":"Which nutrient is especially important for leafy vegetative growth?","o":["Nitrogen","Calcium","Sodium","Chlorine"],"a":0,"e":"Nitrogen supports vigorous vegetative and leaf growth."},{"q":"The rearing of fish commercially is known as ____.","o":["Apiculture","Aquaculture","Horticulture","Sericulture"],"a":1,"e":"Aquaculture is the farming of aquatic organisms, including fish."}],
- "Further Mathematics":[{q:"Differentiate y = x².",o:["x","2x","x²","2"],a:1,e:"The derivative is 2x."},{q:"What is sin 30°?",o:["0","1/2","√3/2","1"],a:1,e:"sin 30° = 1/2."},{q:"If log₁₀ 100 = x, find x.",o:["1","2","10","100"],a:1,e:"10² = 100."},{"q":"If f(x) = 3x + 2, find f(4).","o":["10","12","14","16"],"a":2,"e":"f(4) = 3(4) + 2 = 14."},{"q":"What is the gradient of the line y = 5x − 3?","o":["−3","3","5","−5"],"a":2,"e":"In y = mx + c, the gradient is m, which is 5."}],
- Geography:[{q:"Which instrument measures atmospheric pressure?",o:["Thermometer","Barometer","Hygrometer","Rain gauge"],a:1,e:"A barometer measures atmospheric pressure."},{q:"Lines joining places of equal height are ____.",o:["Isobars","Isotherms","Contours","Latitudes"],a:2,e:"Contour lines join points of equal elevation."},{q:"The largest ocean is the ____.",o:["Atlantic","Indian","Arctic","Pacific"],a:3,e:"The Pacific is the largest ocean."},{"q":"The imaginary line at 0° latitude is the ____.","o":["Tropic of Cancer","Equator","Prime Meridian","Arctic Circle"],"a":1,"e":"The Equator is the line of 0° latitude."},{"q":"The instrument used to measure rainfall is a ____.","o":["Rain gauge","Barometer","Wind vane","Anemometer"],"a":0,"e":"A rain gauge collects and measures precipitation."}],
- History:[{q:"The ancient Oyo Empire was in present-day ____.",o:["Nigeria","Ghana","Senegal","Cameroon"],a:0,e:"The Oyo Empire was in southwestern Nigeria."},{q:"The Berlin Conference of 1884–1885 concerned the ____.",o:["Unification of Germany","Partition of Africa","First World War","Abolition of slavery"],a:1,e:"It established rules for European colonisation in Africa."},{q:"Who was Nigeria's first Prime Minister?",o:["Nnamdi Azikiwe","Abubakar Tafawa Balewa","Obafemi Awolowo","Ahmadu Bello"],a:1,e:"Abubakar Tafawa Balewa was Nigeria's first Prime Minister."},{"q":"The trans-Atlantic slave trade mainly involved the forced movement of Africans to the ____.","o":["Americas","Antarctica","Central Asia","Australia"],"a":0,"e":"Enslaved Africans were transported mainly to the Americas."},{"q":"Nigeria became independent in which year?","o":["1957","1960","1963","1970"],"a":1,"e":"Nigeria gained independence on 1 October 1960."}],
- "Christian Religious Studies":[{q:"Who led the Israelites out of Egypt?",o:["Joshua","Moses","Aaron","David"],a:1,e:"Moses led the Israelites out of Egypt."},{q:"Who helped the injured traveller in Jesus' parable?",o:["A priest","A Levite","A Samaritan","A soldier"],a:2,e:"The Good Samaritan cared for the injured traveller."},{q:"How many apostles did Jesus appoint?",o:["7","10","12","14"],a:2,e:"Jesus appointed twelve apostles."},{"q":"Who betrayed Jesus to the authorities?","o":["Peter","Judas Iscariot","John","Thomas"],"a":1,"e":"Judas Iscariot betrayed Jesus."},{"q":"According to the Gospels, Jesus was born in ____.","o":["Nazareth","Jerusalem","Bethlehem","Jericho"],"a":2,"e":"The Gospel accounts identify Bethlehem as Jesus' birthplace."}],
- "Islamic Studies":[{q:"The holy book of Islam is the ____.",o:["Torah","Qur'an","Psalms","Gospel"],a:1,e:"The Qur'an is the holy book of Islam."},{q:"The pilgrimage to Makkah is called ____.",o:["Zakat","Sawm","Hajj","Salah"],a:2,e:"Hajj is the pilgrimage to Makkah."},{q:"How many obligatory daily prayers are there?",o:["Three","Four","Five","Six"],a:2,e:"There are five obligatory daily prayers."},{"q":"The month of obligatory fasting is ____.","o":["Muharram","Ramadan","Shawwal","Rajab"],"a":1,"e":"Muslims observe the obligatory fast during Ramadan."},{"q":"Zakat is best described as ____.","o":["Pilgrimage","Obligatory almsgiving","Daily prayer","Fasting"],"a":1,"e":"Zakat is obligatory almsgiving for eligible Muslims."}],
- French:[{q:"What does “bonjour” mean?",o:["Good night","Hello / good day","Goodbye","Thank you"],a:1,e:"Bonjour means hello or good day."},{q:"Choose the French word for “book”.",o:["Maison","Livre","Eau","École"],a:1,e:"Livre means book."},{q:"“Merci” means ____.",o:["Please","Sorry","Thank you","Welcome"],a:2,e:"Merci means thank you."},{"q":"Choose the French word for “water”.","o":["Pain","Eau","Lait","Feu"],"a":1,"e":"Eau means water."},{"q":"“Au revoir” is used when you want to say ____.","o":["Goodbye","Good morning","Please","Excuse me"],"a":0,"e":"Au revoir means goodbye."}],
- Music:[{q:"How many lines are on a standard musical staff?",o:["4","5","6","7"],a:1,e:"A standard staff has five lines."},{q:"The speed of music is called ____.",o:["Tempo","Pitch","Harmony","Timbre"],a:0,e:"Tempo is the speed of music."},{q:"Which symbol indicates silence in music?",o:["Note","Rest","Clef","Bar line"],a:1,e:"A rest indicates silence."},{"q":"Which clef is commonly used for higher-pitched notes?","o":["Bass clef","Treble clef","Alto clef only","Tenor clef"],"a":1,"e":"The treble clef is commonly used for higher-pitched parts."},{"q":"The combination of notes played together to support a melody is ____.","o":["Harmony","Tempo","Dynamics","Silence"],"a":0,"e":"Harmony is the combination of notes sounding together."}],
- "Financial Accounting":[
- {q:"The accounting equation is ____.",o:["Assets = Capital − Liabilities","Assets = Capital + Liabilities","Capital = Assets + Liabilities","Liabilities = Assets + Capital"],a:1,e:"Assets = Capital + Liabilities."},
- {q:"Which book is used to record transactions first?",o:["Ledger","Trial balance","Journal","Balance sheet"],a:2,e:"Transactions are first recorded in the journal or books of original entry."},
- {q:"A debit entry is made on which side of an account?",o:["Left","Right","Top","Bottom"],a:0,e:"Debit entries are recorded on the left side."}
- ,{"q":"A statement showing assets, liabilities and capital at a particular date is a ____.","o":["Cash book","Balance sheet","Journal","Invoice"],"a":1,"e":"A balance sheet reports assets, liabilities and equity at a date."},{"q":"The amount owed by a business to its suppliers is a ____.","o":["Debtor","Creditor","Asset","Drawing"],"a":1,"e":"A supplier to whom the business owes money is a creditor."}]
+ "Use of English": [
+  {
+   "q": "Choose the word nearest in meaning to “abundant”.",
+   "o": [
+    "Scarce",
+    "Plentiful",
+    "Tiny",
+    "Empty"
+   ],
+   "a": 1,
+   "e": "Abundant means existing in large quantities; plentiful."
+  },
+  {
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Accomodation",
+    "Acommodation",
+    "Accommodation",
+    "Acommodattion"
+   ],
+   "a": 2,
+   "e": "Accommodation is spelt with double c and double m."
+  },
+  {
+   "q": "Identify the noun in this sentence: “The teacher praised Ada.”",
+   "o": [
+    "Praised",
+    "Teacher",
+    "The",
+    "Ada's"
+   ],
+   "a": 1,
+   "e": "Teacher is a noun; it names a person."
+  },
+  {
+   "q": "Choose the word opposite in meaning to “hostile”.",
+   "o": [
+    "Friendly",
+    "Angry",
+    "Cruel",
+    "Harsh"
+   ],
+   "a": 0,
+   "e": "Hostile means unfriendly; friendly is its opposite."
+  },
+  {
+   "q": "Choose the correct completion: Neither of the boys ____ present.",
+   "o": [
+    "are",
+    "were",
+    "is",
+    "have"
+   ],
+   "a": 2,
+   "e": "Neither is treated as singular here, so use “is”."
+  },
+  {
+   "q": "Choose the correctly punctuated sentence.",
+   "o": [
+    "Where are you going?",
+    "Where are you going.",
+    "Where are you going,",
+    "Where are you going! "
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The plural of “criterion” is ____.",
+   "o": [
+    "criteria",
+    "criterions",
+    "criterias",
+    "criterium"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A person who writes plays is a ____.",
+   "o": [
+    "playwright",
+    "poet",
+    "novelist",
+    "critic"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Choose the word nearest in meaning to “reluctant”.",
+   "o": [
+    "Unwilling",
+    "Eager",
+    "Certain",
+    "Cheerful"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Identify the conjunction: “I stayed home because it rained.”",
+   "o": [
+    "because",
+    "stayed",
+    "home",
+    "rained"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Biology": [
+  {
+   "q": "Which organelle is mainly responsible for photosynthesis?",
+   "o": [
+    "Mitochondrion",
+    "Chloroplast",
+    "Ribosome",
+    "Nucleus"
+   ],
+   "a": 1,
+   "e": "Chloroplasts contain chlorophyll and are the site of photosynthesis."
+  },
+  {
+   "q": "The basic structural and functional unit of life is the ____.",
+   "o": [
+    "Tissue",
+    "Organ",
+    "Cell",
+    "System"
+   ],
+   "a": 2,
+   "e": "The cell is the basic unit of life."
+  },
+  {
+   "q": "Which blood cells help the body fight infection?",
+   "o": [
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Plasma"
+   ],
+   "a": 1,
+   "e": "White blood cells help defend the body against pathogens."
+  },
+  {
+   "q": "Which part of a plant absorbs most water from the soil?",
+   "o": [
+    "Leaf",
+    "Root hair",
+    "Flower",
+    "Stem"
+   ],
+   "a": 1,
+   "e": "Root hairs provide a large surface area for water absorption."
+  },
+  {
+   "q": "The process by which green plants lose water vapour is ____.",
+   "o": [
+    "Respiration",
+    "Transpiration",
+    "Germination",
+    "Pollination"
+   ],
+   "a": 1,
+   "e": "Transpiration is the loss of water vapour, mainly through leaf stomata."
+  },
+  {
+   "q": "Which organ produces insulin?",
+   "o": [
+    "Pancreas",
+    "Liver",
+    "Kidney",
+    "Stomach"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The loss of water vapour through stomata is called ____.",
+   "o": [
+    "Transpiration",
+    "Respiration",
+    "Excretion",
+    "Guttation"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Which molecule carries hereditary information?",
+   "o": [
+    "DNA",
+    "Starch",
+    "Glucose",
+    "Cellulose"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The functional unit of the kidney is the ____.",
+   "o": [
+    "Nephron",
+    "Neuron",
+    "Alveolus",
+    "Villus"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "An organism that makes its own food is a/an ____.",
+   "o": [
+    "Autotroph",
+    "Parasite",
+    "Saprophyte",
+    "Consumer"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Chemistry": [
+  {
+   "q": "What is the chemical symbol for sodium?",
+   "o": [
+    "So",
+    "S",
+    "Na",
+    "Sd"
+   ],
+   "a": 2,
+   "e": "The chemical symbol for sodium is Na."
+  },
+  {
+   "q": "A substance with a pH below 7 is generally ____.",
+   "o": [
+    "Acidic",
+    "Alkaline",
+    "Neutral",
+    "Metallic"
+   ],
+   "a": 0,
+   "e": "Values below 7 indicate acidity."
+  },
+  {
+   "q": "Which particle has a negative electrical charge?",
+   "o": [
+    "Proton",
+    "Neutron",
+    "Electron",
+    "Nucleus"
+   ],
+   "a": 2,
+   "e": "An electron carries a negative charge."
+  },
+  {
+   "q": "What is the atomic number of an element equal to?",
+   "o": [
+    "Number of neutrons",
+    "Number of protons",
+    "Protons plus neutrons",
+    "Number of shells"
+   ],
+   "a": 1,
+   "e": "Atomic number is the number of protons in the nucleus."
+  },
+  {
+   "q": "Which gas is produced when an acid reacts with a carbonate?",
+   "o": [
+    "Oxygen",
+    "Hydrogen",
+    "Carbon dioxide",
+    "Nitrogen"
+   ],
+   "a": 2,
+   "e": "Acid-carbonate reactions release carbon dioxide."
+  },
+  {
+   "q": "Which gas turns limewater milky?",
+   "o": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Hydrogen",
+    "Nitrogen"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The pH of a neutral solution at room temperature is about ____.",
+   "o": [
+    "7",
+    "0",
+    "1",
+    "14"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Which of these is a noble gas?",
+   "o": [
+    "Neon",
+    "Chlorine",
+    "Sodium",
+    "Sulphur"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A catalyst changes the rate of a reaction by ____.",
+   "o": [
+    "Providing an alternative pathway",
+    "Increasing product mass",
+    "Being used up completely",
+    "Changing the equilibrium constant"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The smallest particle of an element that retains its chemical properties is an ____.",
+   "o": [
+    "Atom",
+    "Ion",
+    "Molecule",
+    "Electron"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Physics": [
+  {
+   "q": "What is the SI unit of force?",
+   "o": [
+    "Joule",
+    "Watt",
+    "Newton",
+    "Pascal"
+   ],
+   "a": 2,
+   "e": "Force is measured in newtons (N)."
+  },
+  {
+   "q": "Which instrument measures electric current?",
+   "o": [
+    "Voltmeter",
+    "Ammeter",
+    "Barometer",
+    "Thermometer"
+   ],
+   "a": 1,
+   "e": "An ammeter measures electric current."
+  },
+  {
+   "q": "The speed of an object is distance divided by ____.",
+   "o": [
+    "Mass",
+    "Time",
+    "Force",
+    "Energy"
+   ],
+   "a": 1,
+   "e": "Speed = distance ÷ time."
+  },
+  {
+   "q": "Which form of energy is possessed by a moving body?",
+   "o": [
+    "Potential",
+    "Kinetic",
+    "Chemical",
+    "Nuclear"
+   ],
+   "a": 1,
+   "e": "Kinetic energy is the energy of motion."
+  },
+  {
+   "q": "The image formed by a plane mirror is ____.",
+   "o": [
+    "Real and inverted",
+    "Virtual and upright",
+    "Real and upright",
+    "Virtual and inverted"
+   ],
+   "a": 1,
+   "e": "A plane mirror forms a virtual, upright image."
+  },
+  {
+   "q": "The tendency of a body to resist a change in its state of motion is ____.",
+   "o": [
+    "Inertia",
+    "Momentum",
+    "Pressure",
+    "Power"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Which quantity is measured in joules?",
+   "o": [
+    "Energy",
+    "Force",
+    "Current",
+    "Pressure"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The angle of incidence is equal to the angle of ____ for reflection.",
+   "o": [
+    "Reflection",
+    "Refraction",
+    "Deviation",
+    "Dispersion"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A fuse is connected in a circuit to provide ____ protection.",
+   "o": [
+    "Overcurrent",
+    "Low voltage",
+    "Magnetic",
+    "Thermal insulation"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Which wave requires a material medium?",
+   "o": [
+    "Sound",
+    "Light",
+    "Radio",
+    "X-ray"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Mathematics": [
+  {
+   "q": "What is 15% of 200?",
+   "o": [
+    "15",
+    "20",
+    "30",
+    "40"
+   ],
+   "a": 2,
+   "e": "0.15 × 200 = 30."
+  },
+  {
+   "q": "Solve: 3x = 21.",
+   "o": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "a": 1,
+   "e": "Divide both sides by 3: x = 7."
+  },
+  {
+   "q": "What is the value of 5²?",
+   "o": [
+    "10",
+    "15",
+    "20",
+    "25"
+   ],
+   "a": 3,
+   "e": "5 squared is 5 × 5 = 25."
+  },
+  {
+   "q": "Simplify: 2(3 + 4).",
+   "o": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "a": 2,
+   "e": "First add inside the bracket: 2 × 7 = 14."
+  },
+  {
+   "q": "Find the mean of 2, 4, 6 and 8.",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 1,
+   "e": "Mean = (2 + 4 + 6 + 8) ÷ 4 = 5."
+  },
+  {
+   "q": "Solve: 2x + 5 = 13.",
+   "o": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "What is the area of a rectangle 8 cm long and 3 cm wide?",
+   "o": [
+    "24 cm²",
+    "11 cm²",
+    "22 cm²",
+    "48 cm²"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Express 0.25 as a fraction in its simplest form.",
+   "o": [
+    "1/4",
+    "1/2",
+    "1/5",
+    "3/4"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "What is the next number: 3, 6, 9, 12, __?",
+   "o": [
+    "15",
+    "14",
+    "16",
+    "18"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Find the simple interest on ₦1,000 at 10% per annum for 2 years.",
+   "o": [
+    "₦200",
+    "₦100",
+    "₦150",
+    "₦300"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Literature-in-English": [
+  {
+   "q": "A comparison using “like” or “as” is called a ____.",
+   "o": [
+    "Metaphor",
+    "Simile",
+    "Irony",
+    "Hyperbole"
+   ],
+   "a": 1,
+   "e": "A simile compares two things using like or as."
+  },
+  {
+   "q": "The conversation between characters in a play is called ____.",
+   "o": [
+    "Dialogue",
+    "Soliloquy",
+    "Plot",
+    "Setting"
+   ],
+   "a": 0,
+   "e": "Dialogue is conversation between characters."
+  },
+  {
+   "q": "The central idea explored in a literary work is its ____.",
+   "o": [
+    "Theme",
+    "Rhyme",
+    "Stage",
+    "Act"
+   ],
+   "a": 0,
+   "e": "The theme is the central idea or message."
+  },
+  {
+   "q": "A poem of fourteen lines is commonly called a ____.",
+   "o": [
+    "Ballad",
+    "Sonnet",
+    "Ode",
+    "Elegy"
+   ],
+   "a": 1,
+   "e": "A sonnet traditionally has fourteen lines."
+  },
+  {
+   "q": "A character who opposes the protagonist is the ____.",
+   "o": [
+    "Narrator",
+    "Antagonist",
+    "Chorus",
+    "Foil"
+   ],
+   "a": 1,
+   "e": "The antagonist is the opposing character or force."
+  },
+  {
+   "q": "A speech made by a character alone on stage is a ____.",
+   "o": [
+    "Soliloquy",
+    "Dialogue",
+    "Prologue",
+    "Epilogue"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The sequence of events in a story is its ____.",
+   "o": [
+    "Plot",
+    "Theme",
+    "Tone",
+    "Diction"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A reference to a well-known person or event is an ____.",
+   "o": [
+    "Allusion",
+    "Illusion",
+    "Pun",
+    "Aside"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The repetition of initial consonant sounds is ____.",
+   "o": [
+    "Alliteration",
+    "Assonance",
+    "Irony",
+    "Metonymy"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A poem that expresses grief for the dead is an ____.",
+   "o": [
+    "Elegy",
+    "Ode",
+    "Epic",
+    "Limerick"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Government": [
+  {
+   "q": "The principle of separation of powers is associated with ____.",
+   "o": [
+    "Karl Marx",
+    "Montesquieu",
+    "Adam Smith",
+    "Thomas Hobbes"
+   ],
+   "a": 1,
+   "e": "Montesquieu is strongly associated with separation of powers."
+  },
+  {
+   "q": "A system in which citizens choose their leaders through elections is ____.",
+   "o": [
+    "Monarchy",
+    "Democracy",
+    "Dictatorship",
+    "Oligarchy"
+   ],
+   "a": 1,
+   "e": "Democracy involves participation of citizens in government."
+  },
+  {
+   "q": "The arm of government responsible for interpreting laws is the ____.",
+   "o": [
+    "Executive",
+    "Legislature",
+    "Judiciary",
+    "Civil service"
+   ],
+   "a": 2,
+   "e": "The judiciary interprets laws."
+  },
+  {
+   "q": "A constitution that is difficult to amend is described as ____.",
+   "o": [
+    "Flexible",
+    "Rigid",
+    "Unitary",
+    "Federal"
+   ],
+   "a": 1,
+   "e": "A rigid constitution requires a special procedure for amendment."
+  },
+  {
+   "q": "The right to vote in an election is called ____.",
+   "o": [
+    "Veto",
+    "Franchise",
+    "Mandate",
+    "Tenure"
+   ],
+   "a": 1,
+   "e": "Franchise means the right to vote."
+  },
+  {
+   "q": "The principle that nobody is above the law is called ____.",
+   "o": [
+    "Rule of law",
+    "Collective responsibility",
+    "Delegated legislation",
+    "Political apathy"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "In a presidential system, the president is usually both head of state and head of ____.",
+   "o": [
+    "Government",
+    "Parliament",
+    "Judiciary",
+    "Local council"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The right of a court to declare an action unconstitutional is ____.",
+   "o": [
+    "Judicial review",
+    "Franchise",
+    "Impeachment",
+    "Veto"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A legislature with two chambers is described as ____.",
+   "o": [
+    "Bicameral",
+    "Unicameral",
+    "Federal",
+    "Confederal"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The body responsible for conducting federal elections in Nigeria is ____.",
+   "o": [
+    "INEC",
+    "NJC",
+    "EFCC",
+    "NPC"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Economics": [
+  {
+   "q": "The basic economic problem caused by limited resources is ____.",
+   "o": [
+    "Inflation",
+    "Scarcity",
+    "Deflation",
+    "Monopoly"
+   ],
+   "a": 1,
+   "e": "Scarcity means resources are limited relative to human wants."
+  },
+  {
+   "q": "Demand generally increases when price ____ , all else equal.",
+   "o": [
+    "Rises",
+    "Falls",
+    "Doubles",
+    "Is fixed"
+   ],
+   "a": 1,
+   "e": "The law of demand states that quantity demanded generally rises as price falls."
+  },
+  {
+   "q": "The reward for labour is called ____.",
+   "o": [
+    "Rent",
+    "Interest",
+    "Wage",
+    "Profit"
+   ],
+   "a": 2,
+   "e": "Wages are the reward paid to labour."
+  },
+  {
+   "q": "A market with only one seller is called ____.",
+   "o": [
+    "Oligopoly",
+    "Monopoly",
+    "Perfect competition",
+    "Duopoly"
+   ],
+   "a": 1,
+   "e": "A monopoly has a single supplier of a product with no close substitute."
+  },
+  {
+   "q": "The general rise in prices over time is ____.",
+   "o": [
+    "Recession",
+    "Inflation",
+    "Appreciation",
+    "Surplus"
+   ],
+   "a": 1,
+   "e": "Inflation is a sustained increase in the general price level."
+  },
+  {
+   "q": "A persistent general increase in prices is known as ____.",
+   "o": [
+    "Inflation",
+    "Deflation",
+    "Depression",
+    "Appreciation"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "When supply exceeds demand at a given price, there is a ____.",
+   "o": [
+    "Surplus",
+    "Shortage",
+    "Equilibrium",
+    "Deficit"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The reward for entrepreneurship is ____.",
+   "o": [
+    "Profit",
+    "Wages",
+    "Rent",
+    "Interest"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A market with many buyers and sellers and identical products is closest to ____.",
+   "o": [
+    "Perfect competition",
+    "Monopoly",
+    "Oligopoly",
+    "Monopsony"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The central bank controls money supply partly through ____.",
+   "o": [
+    "Monetary policy",
+    "Fiscal policy only",
+    "Price tagging",
+    "Trade unions"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Commerce": [
+  {
+   "q": "The buying and selling of goods and services is called ____.",
+   "o": [
+    "Production",
+    "Trade",
+    "Banking",
+    "Insurance"
+   ],
+   "a": 1,
+   "e": "Trade is the buying and selling of goods and services."
+  },
+  {
+   "q": "A retailer mainly sells goods to ____.",
+   "o": [
+    "Manufacturers",
+    "Final consumers",
+    "Wholesalers",
+    "Importers"
+   ],
+   "a": 1,
+   "e": "Retailers sell mainly to final consumers."
+  },
+  {
+   "q": "The document sent by a seller showing goods supplied and the amount due is an ____.",
+   "o": [
+    "Invoice",
+    "Receipt",
+    "Cheque",
+    "Catalogue"
+   ],
+   "a": 0,
+   "e": "An invoice requests payment for goods or services supplied."
+  },
+  {
+   "q": "The person who buys goods in bulk and sells to retailers is a ____.",
+   "o": [
+    "Consumer",
+    "Wholesaler",
+    "Broker",
+    "Retailer"
+   ],
+   "a": 1,
+   "e": "Wholesalers buy in bulk and sell mainly to retailers."
+  },
+  {
+   "q": "A document acknowledging payment received is a ____.",
+   "o": [
+    "Invoice",
+    "Receipt",
+    "Order",
+    "Debit note"
+   ],
+   "a": 1,
+   "e": "A receipt confirms that payment has been made."
+  },
+  {
+   "q": "The document listing goods sent by a seller is a ____.",
+   "o": [
+    "Dispatch note",
+    "Cheque",
+    "Receipt",
+    "Statement of account"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A person who brings buyers and sellers together for a fee is a ____.",
+   "o": [
+    "Broker",
+    "Retailer",
+    "Consumer",
+    "Manufacturer"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The process of protecting people against specified financial losses is ____.",
+   "o": [
+    "Insurance",
+    "Warehousing",
+    "Advertising",
+    "Packaging"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A cheque is an instruction to a bank to ____.",
+   "o": [
+    "Pay a stated sum",
+    "Deliver goods",
+    "Lend a house",
+    "Print currency"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The exchange of goods for goods without money is ____.",
+   "o": [
+    "Barter",
+    "Retailing",
+    "Hire purchase",
+    "Leasing"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Agricultural Science": [
+  {
+   "q": "Which of these is a leguminous crop?",
+   "o": [
+    "Maize",
+    "Cowpea",
+    "Rice",
+    "Cassava"
+   ],
+   "a": 1,
+   "e": "Cowpea is a legume."
+  },
+  {
+   "q": "The removal of unwanted plants is called ____.",
+   "o": [
+    "Harvesting",
+    "Weeding",
+    "Pruning",
+    "Thinning"
+   ],
+   "a": 1,
+   "e": "Weeding removes unwanted plants."
+  },
+  {
+   "q": "Which tool is used for loosening soil?",
+   "o": [
+    "Cutlass",
+    "Hoe",
+    "Sickle",
+    "Basket"
+   ],
+   "a": 1,
+   "e": "A hoe is used for loosening soil."
+  },
+  {
+   "q": "Which nutrient is especially important for leafy vegetative growth?",
+   "o": [
+    "Nitrogen",
+    "Calcium",
+    "Sodium",
+    "Chlorine"
+   ],
+   "a": 0,
+   "e": "Nitrogen supports vigorous vegetative and leaf growth."
+  },
+  {
+   "q": "The rearing of fish commercially is known as ____.",
+   "o": [
+    "Apiculture",
+    "Aquaculture",
+    "Horticulture",
+    "Sericulture"
+   ],
+   "a": 1,
+   "e": "Aquaculture is the farming of aquatic organisms, including fish."
+  },
+  {
+   "q": "The science of soil management and crop production is ____.",
+   "o": [
+    "Agronomy",
+    "Anatomy",
+    "Ecology",
+    "Pathology"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Which implement is commonly used for primary tillage?",
+   "o": [
+    "Plough",
+    "Rake",
+    "Watering can",
+    "Secateurs"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The transfer of pollen from anther to stigma is ____.",
+   "o": [
+    "Pollination",
+    "Fertilisation",
+    "Germination",
+    "Dispersal"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A young female cow that has not calved is a ____.",
+   "o": [
+    "Heifer",
+    "Bull",
+    "Steer",
+    "Calf"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The rearing of honey bees is called ____.",
+   "o": [
+    "Apiculture",
+    "Sericulture",
+    "Aquaculture",
+    "Horticulture"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Further Mathematics": [
+  {
+   "q": "Differentiate y = x².",
+   "o": [
+    "x",
+    "2x",
+    "x²",
+    "2"
+   ],
+   "a": 1,
+   "e": "The derivative is 2x."
+  },
+  {
+   "q": "What is sin 30°?",
+   "o": [
+    "0",
+    "1/2",
+    "√3/2",
+    "1"
+   ],
+   "a": 1,
+   "e": "sin 30° = 1/2."
+  },
+  {
+   "q": "If log₁₀ 100 = x, find x.",
+   "o": [
+    "1",
+    "2",
+    "10",
+    "100"
+   ],
+   "a": 1,
+   "e": "10² = 100."
+  },
+  {
+   "q": "If f(x) = 3x + 2, find f(4).",
+   "o": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "a": 2,
+   "e": "f(4) = 3(4) + 2 = 14."
+  },
+  {
+   "q": "What is the gradient of the line y = 5x − 3?",
+   "o": [
+    "−3",
+    "3",
+    "5",
+    "−5"
+   ],
+   "a": 2,
+   "e": "In y = mx + c, the gradient is m, which is 5."
+  },
+  {
+   "q": "If y = 4x, dy/dx is ____.",
+   "o": [
+    "4",
+    "x",
+    "4x",
+    "0"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The determinant of [[1,2],[3,4]] is ____.",
+   "o": [
+    "−2",
+    "2",
+    "10",
+    "−10"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "If log₂ 8 = x, then x = ____.",
+   "o": [
+    "3",
+    "2",
+    "4",
+    "8"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The magnitude of vector (3,4) is ____.",
+   "o": [
+    "5",
+    "7",
+    "12",
+    "25"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The roots of x² − 5x + 6 = 0 are ____.",
+   "o": [
+    "2 and 3",
+    "1 and 6",
+    "−2 and −3",
+    "2 and −3"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Geography": [
+  {
+   "q": "Which instrument measures atmospheric pressure?",
+   "o": [
+    "Thermometer",
+    "Barometer",
+    "Hygrometer",
+    "Rain gauge"
+   ],
+   "a": 1,
+   "e": "A barometer measures atmospheric pressure."
+  },
+  {
+   "q": "Lines joining places of equal height are ____.",
+   "o": [
+    "Isobars",
+    "Isotherms",
+    "Contours",
+    "Latitudes"
+   ],
+   "a": 2,
+   "e": "Contour lines join points of equal elevation."
+  },
+  {
+   "q": "The largest ocean is the ____.",
+   "o": [
+    "Atlantic",
+    "Indian",
+    "Arctic",
+    "Pacific"
+   ],
+   "a": 3,
+   "e": "The Pacific is the largest ocean."
+  },
+  {
+   "q": "The imaginary line at 0° latitude is the ____.",
+   "o": [
+    "Tropic of Cancer",
+    "Equator",
+    "Prime Meridian",
+    "Arctic Circle"
+   ],
+   "a": 1,
+   "e": "The Equator is the line of 0° latitude."
+  },
+  {
+   "q": "The instrument used to measure rainfall is a ____.",
+   "o": [
+    "Rain gauge",
+    "Barometer",
+    "Wind vane",
+    "Anemometer"
+   ],
+   "a": 0,
+   "e": "A rain gauge collects and measures precipitation."
+  },
+  {
+   "q": "The instrument used to measure wind speed is an ____.",
+   "o": [
+    "Anemometer",
+    "Barometer",
+    "Hygrometer",
+    "Thermometer"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Rocks formed from cooled magma or lava are ____.",
+   "o": [
+    "Igneous",
+    "Sedimentary",
+    "Metamorphic",
+    "Organic"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The study of population is called ____.",
+   "o": [
+    "Demography",
+    "Cartography",
+    "Geology",
+    "Climatology"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A map scale expresses the relationship between map distance and ____ distance.",
+   "o": [
+    "Ground",
+    "Vertical",
+    "Magnetic",
+    "Angular"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The seasonal reversal of winds in parts of Asia is associated with the ____.",
+   "o": [
+    "Monsoon",
+    "Tornado",
+    "Trade inversion",
+    "Sea breeze only"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "History": [
+  {
+   "q": "The ancient Oyo Empire was in present-day ____.",
+   "o": [
+    "Nigeria",
+    "Ghana",
+    "Senegal",
+    "Cameroon"
+   ],
+   "a": 0,
+   "e": "The Oyo Empire was in southwestern Nigeria."
+  },
+  {
+   "q": "The Berlin Conference of 1884–1885 concerned the ____.",
+   "o": [
+    "Unification of Germany",
+    "Partition of Africa",
+    "First World War",
+    "Abolition of slavery"
+   ],
+   "a": 1,
+   "e": "It established rules for European colonisation in Africa."
+  },
+  {
+   "q": "Who was Nigeria's first Prime Minister?",
+   "o": [
+    "Nnamdi Azikiwe",
+    "Abubakar Tafawa Balewa",
+    "Obafemi Awolowo",
+    "Ahmadu Bello"
+   ],
+   "a": 1,
+   "e": "Abubakar Tafawa Balewa was Nigeria's first Prime Minister."
+  },
+  {
+   "q": "The trans-Atlantic slave trade mainly involved the forced movement of Africans to the ____.",
+   "o": [
+    "Americas",
+    "Antarctica",
+    "Central Asia",
+    "Australia"
+   ],
+   "a": 0,
+   "e": "Enslaved Africans were transported mainly to the Americas."
+  },
+  {
+   "q": "Nigeria became independent in which year?",
+   "o": [
+    "1957",
+    "1960",
+    "1963",
+    "1970"
+   ],
+   "a": 1,
+   "e": "Nigeria gained independence on 1 October 1960."
+  },
+  {
+   "q": "The Sokoto Caliphate was founded by ____.",
+   "o": [
+    "Usman dan Fodio",
+    "Jaja of Opobo",
+    "Tiv leaders",
+    "Oba Ovonramwen"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The Nigerian Civil War ended in ____.",
+   "o": [
+    "1970",
+    "1960",
+    "1963",
+    "1975"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The ancient Benin Kingdom was especially known for its ____.",
+   "o": [
+    "Bronze and brass works",
+    "Pyramids",
+    "Silk production",
+    "Viking ships"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The League of Nations was formed after the ____.",
+   "o": [
+    "First World War",
+    "Second World War",
+    "Cold War",
+    "Napoleonic Wars"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The trans-Saharan trade linked West Africa with North Africa across the ____.",
+   "o": [
+    "Sahara Desert",
+    "Kalahari Desert",
+    "Congo Basin",
+    "Nile Delta"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Christian Religious Studies": [
+  {
+   "q": "Who led the Israelites out of Egypt?",
+   "o": [
+    "Joshua",
+    "Moses",
+    "Aaron",
+    "David"
+   ],
+   "a": 1,
+   "e": "Moses led the Israelites out of Egypt."
+  },
+  {
+   "q": "Who helped the injured traveller in Jesus' parable?",
+   "o": [
+    "A priest",
+    "A Levite",
+    "A Samaritan",
+    "A soldier"
+   ],
+   "a": 2,
+   "e": "The Good Samaritan cared for the injured traveller."
+  },
+  {
+   "q": "How many apostles did Jesus appoint?",
+   "o": [
+    "7",
+    "10",
+    "12",
+    "14"
+   ],
+   "a": 2,
+   "e": "Jesus appointed twelve apostles."
+  },
+  {
+   "q": "Who betrayed Jesus to the authorities?",
+   "o": [
+    "Peter",
+    "Judas Iscariot",
+    "John",
+    "Thomas"
+   ],
+   "a": 1,
+   "e": "Judas Iscariot betrayed Jesus."
+  },
+  {
+   "q": "According to the Gospels, Jesus was born in ____.",
+   "o": [
+    "Nazareth",
+    "Jerusalem",
+    "Bethlehem",
+    "Jericho"
+   ],
+   "a": 2,
+   "e": "The Gospel accounts identify Bethlehem as Jesus' birthplace."
+  },
+  {
+   "q": "Who interpreted Pharaoh's dreams in Egypt?",
+   "o": [
+    "Joseph",
+    "Moses",
+    "Aaron",
+    "Joshua"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The fruit of the Spirit is listed in which New Testament letter?",
+   "o": [
+    "Galatians",
+    "Romans",
+    "Hebrews",
+    "James"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Who denied Jesus three times?",
+   "o": [
+    "Peter",
+    "Andrew",
+    "Judas",
+    "Philip"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The Sermon on the Mount is recorded in the Gospel of ____.",
+   "o": [
+    "Matthew",
+    "Mark",
+    "Luke only",
+    "John"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The covenant sign given to Noah was the ____.",
+   "o": [
+    "Rainbow",
+    "Olive branch",
+    "Burning bush",
+    "Stone tablets"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Islamic Studies": [
+  {
+   "q": "The holy book of Islam is the ____.",
+   "o": [
+    "Torah",
+    "Qur'an",
+    "Psalms",
+    "Gospel"
+   ],
+   "a": 1,
+   "e": "The Qur'an is the holy book of Islam."
+  },
+  {
+   "q": "The pilgrimage to Makkah is called ____.",
+   "o": [
+    "Zakat",
+    "Sawm",
+    "Hajj",
+    "Salah"
+   ],
+   "a": 2,
+   "e": "Hajj is the pilgrimage to Makkah."
+  },
+  {
+   "q": "How many obligatory daily prayers are there?",
+   "o": [
+    "Three",
+    "Four",
+    "Five",
+    "Six"
+   ],
+   "a": 2,
+   "e": "There are five obligatory daily prayers."
+  },
+  {
+   "q": "The month of obligatory fasting is ____.",
+   "o": [
+    "Muharram",
+    "Ramadan",
+    "Shawwal",
+    "Rajab"
+   ],
+   "a": 1,
+   "e": "Muslims observe the obligatory fast during Ramadan."
+  },
+  {
+   "q": "Zakat is best described as ____.",
+   "o": [
+    "Pilgrimage",
+    "Obligatory almsgiving",
+    "Daily prayer",
+    "Fasting"
+   ],
+   "a": 1,
+   "e": "Zakat is obligatory almsgiving for eligible Muslims."
+  },
+  {
+   "q": "The first month of the Islamic calendar is ____.",
+   "o": [
+    "Muharram",
+    "Ramadan",
+    "Shawwal",
+    "Dhul-Hijjah"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The night journey of Prophet Muhammad is known as ____.",
+   "o": [
+    "Isra and Mi'raj",
+    "Hijrah",
+    "Badr",
+    "Aqabah"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The angel who conveyed revelation to Prophet Muhammad was ____.",
+   "o": [
+    "Jibril",
+    "Mikail",
+    "Israfil",
+    "Azrail"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The battle of Badr took place in the ____ year after Hijrah.",
+   "o": [
+    "Second",
+    "First",
+    "Third",
+    "Fifth"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The declaration of faith in Islam is called the ____.",
+   "o": [
+    "Shahadah",
+    "Salah",
+    "Zakat",
+    "Sawm"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "French": [
+  {
+   "q": "What does “bonjour” mean?",
+   "o": [
+    "Good night",
+    "Hello / good day",
+    "Goodbye",
+    "Thank you"
+   ],
+   "a": 1,
+   "e": "Bonjour means hello or good day."
+  },
+  {
+   "q": "Choose the French word for “book”.",
+   "o": [
+    "Maison",
+    "Livre",
+    "Eau",
+    "École"
+   ],
+   "a": 1,
+   "e": "Livre means book."
+  },
+  {
+   "q": "“Merci” means ____.",
+   "o": [
+    "Please",
+    "Sorry",
+    "Thank you",
+    "Welcome"
+   ],
+   "a": 2,
+   "e": "Merci means thank you."
+  },
+  {
+   "q": "Choose the French word for “water”.",
+   "o": [
+    "Pain",
+    "Eau",
+    "Lait",
+    "Feu"
+   ],
+   "a": 1,
+   "e": "Eau means water."
+  },
+  {
+   "q": "“Au revoir” is used when you want to say ____.",
+   "o": [
+    "Goodbye",
+    "Good morning",
+    "Please",
+    "Excuse me"
+   ],
+   "a": 0,
+   "e": "Au revoir means goodbye."
+  },
+  {
+   "q": "“Je m'appelle Amina” means ____.",
+   "o": [
+    "My name is Amina",
+    "I am hungry",
+    "Where is Amina?",
+    "I like Amina"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The French word for “red” is ____.",
+   "o": [
+    "rouge",
+    "bleu",
+    "vert",
+    "noir"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "“Nous” is the French pronoun for ____.",
+   "o": [
+    "we",
+    "you",
+    "they",
+    "I"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Choose the French word for “school”.",
+   "o": [
+    "école",
+    "maison",
+    "livre",
+    "chaise"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "“Je suis étudiant” means ____.",
+   "o": [
+    "I am a student",
+    "I am a teacher",
+    "I am at home",
+    "I am tired"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Music": [
+  {
+   "q": "How many lines are on a standard musical staff?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "a": 1,
+   "e": "A standard staff has five lines."
+  },
+  {
+   "q": "The speed of music is called ____.",
+   "o": [
+    "Tempo",
+    "Pitch",
+    "Harmony",
+    "Timbre"
+   ],
+   "a": 0,
+   "e": "Tempo is the speed of music."
+  },
+  {
+   "q": "Which symbol indicates silence in music?",
+   "o": [
+    "Note",
+    "Rest",
+    "Clef",
+    "Bar line"
+   ],
+   "a": 1,
+   "e": "A rest indicates silence."
+  },
+  {
+   "q": "Which clef is commonly used for higher-pitched notes?",
+   "o": [
+    "Bass clef",
+    "Treble clef",
+    "Alto clef only",
+    "Tenor clef"
+   ],
+   "a": 1,
+   "e": "The treble clef is commonly used for higher-pitched parts."
+  },
+  {
+   "q": "The combination of notes played together to support a melody is ____.",
+   "o": [
+    "Harmony",
+    "Tempo",
+    "Dynamics",
+    "Silence"
+   ],
+   "a": 0,
+   "e": "Harmony is the combination of notes sounding together."
+  },
+  {
+   "q": "The distance between two pitches is called an ____.",
+   "o": [
+    "Interval",
+    "Tempo",
+    "Timbre",
+    "Beat"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A musical composition for a solo instrument is often called a ____.",
+   "o": [
+    "Solo",
+    "Duet",
+    "Trio",
+    "Chorus"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The symbol placed at the beginning of a staff to identify pitch is a ____.",
+   "o": [
+    "Clef",
+    "Rest",
+    "Bar line",
+    "Tie"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A group of three notes played in the time of two is a ____.",
+   "o": [
+    "Triplet",
+    "Duet",
+    "Octave",
+    "Trill"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The gradual increase in loudness is called ____.",
+   "o": [
+    "Crescendo",
+    "Diminuendo",
+    "Adagio",
+    "Staccato"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ],
+ "Financial Accounting": [
+  {
+   "q": "The accounting equation is ____.",
+   "o": [
+    "Assets = Capital − Liabilities",
+    "Assets = Capital + Liabilities",
+    "Capital = Assets + Liabilities",
+    "Liabilities = Assets + Capital"
+   ],
+   "a": 1,
+   "e": "Assets = Capital + Liabilities."
+  },
+  {
+   "q": "Which book is used to record transactions first?",
+   "o": [
+    "Ledger",
+    "Trial balance",
+    "Journal",
+    "Balance sheet"
+   ],
+   "a": 2,
+   "e": "Transactions are first recorded in the journal or books of original entry."
+  },
+  {
+   "q": "A debit entry is made on which side of an account?",
+   "o": [
+    "Left",
+    "Right",
+    "Top",
+    "Bottom"
+   ],
+   "a": 0,
+   "e": "Debit entries are recorded on the left side."
+  },
+  {
+   "q": "A statement showing assets, liabilities and capital at a particular date is a ____.",
+   "o": [
+    "Cash book",
+    "Balance sheet",
+    "Journal",
+    "Invoice"
+   ],
+   "a": 1,
+   "e": "A balance sheet reports assets, liabilities and equity at a date."
+  },
+  {
+   "q": "The amount owed by a business to its suppliers is a ____.",
+   "o": [
+    "Debtor",
+    "Creditor",
+    "Asset",
+    "Drawing"
+   ],
+   "a": 1,
+   "e": "A supplier to whom the business owes money is a creditor."
+  },
+  {
+   "q": "The amount deducted from the list price of goods is a trade ____.",
+   "o": [
+    "Discount",
+    "Capital",
+    "Liability",
+    "Commission"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "An amount owed by a customer to a business is a ____.",
+   "o": [
+    "Debtor",
+    "Creditor",
+    "Capital",
+    "Expense"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "The accounting record for individual customers is the ____ ledger.",
+   "o": [
+    "Sales",
+    "Purchases",
+    "General",
+    "Nominal"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "A trial balance is prepared mainly to test the arithmetical accuracy of the ____.",
+   "o": [
+    "Ledger accounts",
+    "Cash budget",
+    "Business plan",
+    "Invoice book"
+   ],
+   "a": 0,
+   "e": 0
+  },
+  {
+   "q": "Money invested by the owner in a business is called ____.",
+   "o": [
+    "Capital",
+    "Drawings",
+    "Revenue",
+    "Expense"
+   ],
+   "a": 0,
+   "e": 0
+  }
+ ]
 };
 let stream="",subject="",questions=[],index=0,answers={},timeLeft=600,timerHandle=null;
 const $=id=>document.getElementById(id);
