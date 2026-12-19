@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#102a56">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AD JAMB CBT">
 <meta name="description" content="Free JAMB UTME practice for Science, Arts and Commercial students.">
 <title>AD JAMB CBT Practice</title>
 <style>
@@ -15,6 +18,11 @@
 <body>
 <header><div class="wrap"><div class="brand">AD JAMB CBT PRACTICE</div><span class="pill">FREE UTME PRACTICE</span><h1>Prepare smarter.<br>Practise with confidence.</h1><p>Choose your study area, select a subject and practise with instant feedback. Built for Science, Arts and Commercial students.</p></div></header>
 <main>
+<section class="panel" id="installPanel">
+<h2 class="section-title">Use AD JAMB CBT offline</h2>
+<p class="sub" id="offlineHelp">Install this app while you have internet. After the first successful load, your subjects and questions can be used without internet on this device.</p>
+<div class="row"><button class="btn" id="installBtn" type="button">Install app</button><span class="sub" id="connectionStatus" aria-live="polite">Checking connection…</span></div>
+</section>
 <section class="panel" id="home">
 <h2 class="section-title">Choose your study area</h2><p class="sub">Select the area that best matches your intended course. You can change it at any time.</p>
 <div class="streams">
@@ -9995,6 +10003,46 @@ function finish(auto=false){if($("quizPanel").classList.contains("hidden"))retur
 $("againBtn").onclick=()=>{ $("resultPanel").classList.add("hidden");$("subjectPanel").classList.remove("hidden");};
 </script>
 <script>
-if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(err => console.log("Offline setup:", err))); }
+let installPromptEvent = null;
+const installBtn = document.getElementById("installBtn");
+const connectionStatus = document.getElementById("connectionStatus");
+const offlineHelp = document.getElementById("offlineHelp");
+
+function updateConnectionStatus() {
+  const online = navigator.onLine;
+  connectionStatus.textContent = online ? "Internet connected" : "You are offline";
+  if (!online) offlineHelp.textContent = "You are offline. If you opened or installed this app successfully before, your practice questions should still work.";
+}
+window.addEventListener("online", updateConnectionStatus);
+window.addEventListener("offline", updateConnectionStatus);
+updateConnectionStatus();
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(registration => registration.update().catch(() => {}))
+      .catch(err => console.log("Offline setup:", err));
+  });
+}
+
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  installPromptEvent = event;
+  installBtn.hidden = false;
+});
+window.addEventListener("appinstalled", () => {
+  installPromptEvent = null;
+  installBtn.textContent = "App installed";
+  installBtn.disabled = true;
+});
+installBtn.addEventListener("click", async () => {
+  if (installPromptEvent) {
+    installPromptEvent.prompt();
+    await installPromptEvent.userChoice;
+    installPromptEvent = null;
+  } else {
+    offlineHelp.textContent = "To install: open this page in Chrome, tap the three dots (⋮), then choose Install app or Add to Home screen. Visit once while online and wait for it to finish loading before going offline.";
+  }
+});
 </script>
 </body></html>
