@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#102a56"/>
+  <rect x="86" y="78" width="340" height="356" rx="34" fill="#fff"/>
+  <path d="M145 164h222M145 226h222M145 288h130" stroke="#2457c5" stroke-width="24" stroke-linecap="round"/>
+  <path d="m286 344 36 36 70-83" fill="none" stroke="#13804b" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="132" font-family="Arial,sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#102a56">AD CBT</text>
+</svg>
