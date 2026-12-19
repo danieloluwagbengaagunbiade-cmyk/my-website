@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102a56">
+<meta name="description" content="Free JAMB UTME practice for Science, Arts and Commercial students.">
+<title>AD JAMB CBT Practice</title>
+<style>
+:root{--navy:#102a56;--blue:#2457c5;--ink:#17233b;--muted:#64748b;--bg:#f4f7fc;--line:#e2e8f0;--white:#fff;--green:#13804b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}header{background:linear-gradient(125deg,#102a56,#2457c5);color:#fff;padding:25px 18px 34px} .wrap{max-width:980px;margin:auto}header .brand{font-weight:800;letter-spacing:.3px}header h1{font-size:clamp(27px,5vw,42px);line-height:1.12;margin:22px 0 10px}header p{color:#dbeafe;max-width:620px;line-height:1.6;margin:0}.pill{display:inline-block;border:1px solid #ffffff55;border-radius:30px;padding:6px 12px;font-size:12px;color:#eaf2ff}main{max-width:980px;margin:-15px auto 40px;padding:0 16px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px;box-shadow:0 8px 24px #17233b0a}.section-title{font-size:21px;margin:0 0 7px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 17px}.streams{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stream{border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px;text-align:left;cursor:pointer;transition:.15s}.stream:hover,.stream.active{border-color:var(--blue);box-shadow:0 0 0 2px #2457c51a}.stream .emoji{font-size:27px}.stream strong{display:block;margin:8px 0 4px;font-size:17px}.stream small{color:var(--muted);line-height:1.4}.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}.subject{border:1px solid var(--line);border-radius:11px;padding:12px;background:#fff;text-align:left;cursor:pointer;color:var(--ink)}.subject.active{background:#edf3ff;border-color:var(--blue);color:#1744a3}.subject small{display:block;color:var(--muted);margin-top:4px}.btn{border:0;border-radius:10px;background:var(--blue);color:white;padding:12px 17px;font-weight:700;cursor:pointer}.btn.secondary{background:#eaf0fb;color:#1d438d}.btn:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.hidden{display:none!important}.notice{background:#fff8e8;border:1px solid #f3d89a;color:#76520b;border-radius:11px;padding:12px;font-size:13px;line-height:1.5}.question{font-size:18px;font-weight:700;line-height:1.5;margin:18px 0}.option{display:flex;gap:10px;align-items:flex-start;padding:13px;border:1px solid var(--line);border-radius:11px;margin:9px 0;cursor:pointer}.option input{margin-top:4px;accent-color:var(--blue)}.option:has(input:checked){border-color:var(--blue);background:#f0f5ff}.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px}.progress{height:7px;background:#e9eef6;border-radius:20px;overflow:hidden;margin:14px 0}.progress span{display:block;height:100%;background:var(--blue);width:0}.result{font-size:32px;font-weight:800;color:var(--green)}footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}a{color:inherit} @media(max-width:620px){.streams{grid-template-columns:1fr}.panel{padding:16px}header{padding-top:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">AD JAMB CBT PRACTICE</div><span class="pill">FREE UTME PRACTICE</span><h1>Prepare smarter.<br>Practise with confidence.</h1><p>Choose your study area, select a subject and practise with instant feedback. Built for Science, Arts and Commercial students.</p></div></header>
+<main>
+<section class="panel" id="home">
+<h2 class="section-title">Choose your study area</h2><p class="sub">Select the area that best matches your intended course. You can change it at any time.</p>
+<div class="streams">
+<button class="stream" data-stream="Science"><span class="emoji">🔬</span><strong>Science</strong><small>Biology, Chemistry, Physics, Mathematics and more.</small></button>
+<button class="stream" data-stream="Arts"><span class="emoji">📚</span><strong>Arts</strong><small>Literature, Government, History, CRS, IRS and more.</small></button>
+<button class="stream" data-stream="Commercial"><span class="emoji">📊</span><strong>Commercial</strong><small>Economics, Commerce, Accounting and Mathematics.</small></button>
+</div>
+</section>
+<section class="panel hidden" id="subjectPanel">
+<h2 class="section-title" id="subjectHeading">Choose a subject</h2><p class="sub">English Language is a compulsory UTME subject. Choose subjects that match the current JAMB brochure requirements for your intended course.</p>
+<div class="subjects" id="subjectList"></div>
+<div class="row" style="margin-top:17px"><button class="btn" id="startBtn" disabled>Start practice</button><button class="btn secondary" id="backBtn">Change study area</button></div>
+</section>
+<section class="panel hidden" id="quizPanel">
+<div class="topline"><span id="quizSubject">Practice</span><span id="counter">Question 1 of 5</span></div><div class="progress"><span id="bar"></span></div>
+<div class="question" id="questionText"></div><div id="options"></div>
+<div class="row" style="justify-content:space-between;margin-top:18px"><button class="btn secondary" id="prevBtn">Previous</button><button class="btn" id="nextBtn">Next</button><button class="btn hidden" id="finishBtn">Finish practice</button></div>
+</section>
+<section class="panel hidden" id="resultPanel"><h2 class="section-title">Your practice result</h2><div class="result" id="score"></div><p class="sub" id="feedback"></p><button class="btn" id="againBtn">Practise another subject</button></section>
+<section class="panel"><h2 class="section-title">About this practice site</h2><p class="sub" style="margin-bottom:0">AD JAMB CBT Practice is a free independent learning project. Starter questions are practice examples, not official JAMB examination questions. Always confirm the correct UTME subject combination for your chosen course using the current JAMB brochure.</p></section>
+</main>
+<footer>© 2026 AD JAMB CBT Practice · Free practice for learners</footer>
+<script>
+const subjects={
+ Science:["Use of English","Biology","Chemistry","Physics","Mathematics","Agricultural Science","Further Mathematics","Geography"],
+ Arts:["Use of English","Literature-in-English","Government","History","Christian Religious Studies","Islamic Studies","French","Music"],
+ Commercial:["Use of English","Economics","Commerce","Financial Accounting","Mathematics","Government","Geography"]
+};
+const banks={
+ "Use of English":[
+ {q:"Choose the word nearest in meaning to “abundant”.",o:["Scarce","Plentiful","Tiny","Empty"],a:1,e:"Abundant means existing in large quantities; plentiful."},
+ {q:"Choose the correctly spelt word.",o:["Accomodation","Acommodation","Accommodation","Acommodattion"],a:2,e:"Accommodation is spelt with double c and double m."},
+ {q:"Identify the noun in this sentence: “The teacher praised Ada.”",o:["Praised","Teacher","The","Ada's"],a:1,e:"Teacher is a noun; it names a person."}
+ ],
+ Biology:[
+ {q:"Which organelle is mainly responsible for photosynthesis?",o:["Mitochondrion","Chloroplast","Ribosome","Nucleus"],a:1,e:"Chloroplasts contain chlorophyll and are the site of photosynthesis."},
+ {q:"The basic structural and functional unit of life is the ____.",o:["Tissue","Organ","Cell","System"],a:2,e:"The cell is the basic unit of life."},
+ {q:"Which blood cells help the body fight infection?",o:["Red blood cells","White blood cells","Platelets","Plasma"],a:1,e:"White blood cells help defend the body against pathogens."}
+ ],
+ Chemistry:[
+ {q:"What is the chemical symbol for sodium?",o:["So","S","Na","Sd"],a:2,e:"The chemical symbol for sodium is Na."},
+ {q:"A substance with a pH below 7 is generally ____.",o:["Acidic","Alkaline","Neutral","Metallic"],a:0,e:"Values below 7 indicate acidity."},
+ {q:"Which particle has a negative electrical charge?",o:["Proton","Neutron","Electron","Nucleus"],a:2,e:"An electron carries a negative charge."}
+ ],
+ Physics:[
+ {q:"What is the SI unit of force?",o:["Joule","Watt","Newton","Pascal"],a:2,e:"Force is measured in newtons (N)."},
+ {q:"Which instrument measures electric current?",o:["Voltmeter","Ammeter","Barometer","Thermometer"],a:1,e:"An ammeter measures electric current."},
+ {q:"The speed of an object is distance divided by ____.",o:["Mass","Time","Force","Energy"],a:1,e:"Speed = distance ÷ time."}
+ ],
+ Mathematics:[
+ {q:"What is 15% of 200?",o:["15","20","30","40"],a:2,e:"0.15 × 200 = 30."},
+ {q:"Solve: 3x = 21.",o:["6","7","8","9"],a:1,e:"Divide both sides by 3: x = 7."},
+ {q:"What is the value of 5²?",o:["10","15","20","25"],a:3,e:"5 squared is 5 × 5 = 25."}
+ ],
+ "Literature-in-English":[
+ {q:"A comparison using “like” or “as” is called a ____.",o:["Metaphor","Simile","Irony","Hyperbole"],a:1,e:"A simile compares two things using like or as."},
+ {q:"The conversation between characters in a play is called ____.",o:["Dialogue","Soliloquy","Plot","Setting"],a:0,e:"Dialogue is conversation between characters."},
+ {q:"The central idea explored in a literary work is its ____.",o:["Theme","Rhyme","Stage","Act"],a:0,e:"The theme is the central idea or message."}
+ ],
+ Government:[
+ {q:"The principle of separation of powers is associated with ____.",o:["Karl Marx","Montesquieu","Adam Smith","Thomas Hobbes"],a:1,e:"Montesquieu is strongly associated with separation of powers."},
+ {q:"A system in which citizens choose their leaders through elections is ____.",o:["Monarchy","Democracy","Dictatorship","Oligarchy"],a:1,e:"Democracy involves participation of citizens in government."},
+ {q:"The arm of government responsible for interpreting laws is the ____.",o:["Executive","Legislature","Judiciary","Civil service"],a:2,e:"The judiciary interprets laws."}
+ ],
+ Economics:[
+ {q:"The basic economic problem caused by limited resources is ____.",o:["Inflation","Scarcity","Deflation","Monopoly"],a:1,e:"Scarcity means resources are limited relative to human wants."},
+ {q:"Demand generally increases when price ____ , all else equal.",o:["Rises","Falls","Doubles","Is fixed"],a:1,e:"The law of demand states that quantity demanded generally rises as price falls."},
+ {q:"The reward for labour is called ____.",o:["Rent","Interest","Wage","Profit"],a:2,e:"Wages are the reward paid to labour."}
+ ],
+ Commerce:[
+ {q:"The buying and selling of goods and services is called ____.",o:["Production","Trade","Banking","Insurance"],a:1,e:"Trade is the buying and selling of goods and services."},
+ {q:"A retailer mainly sells goods to ____.",o:["Manufacturers","Final consumers","Wholesalers","Importers"],a:1,e:"Retailers sell mainly to final consumers."},
+ {q:"The document sent by a seller showing goods supplied and the amount due is an ____.",o:["Invoice","Receipt","Cheque","Catalogue"],a:0,e:"An invoice requests payment for goods or services supplied."}
+ ],
+ "Financial Accounting":[
+ {q:"The accounting equation is ____.",o:["Assets = Capital − Liabilities","Assets = Capital + Liabilities","Capital = Assets + Liabilities","Liabilities = Assets + Capital"],a:1,e:"Assets = Capital + Liabilities."},
+ {q:"Which book is used to record transactions first?",o:["Ledger","Trial balance","Journal","Balance sheet"],a:2,e:"Transactions are first recorded in the journal or books of original entry."},
+ {q:"A debit entry is made on which side of an account?",o:["Left","Right","Top","Bottom"],a:0,e:"Debit entries are recorded on the left side."}
+ ]
+};
+let stream="",subject="",questions=[],index=0,answers={};
+const $=id=>document.getElementById(id);
+document.querySelectorAll(".stream").forEach(b=>b.addEventListener("click",()=>chooseStream(b.dataset.stream)));
+function chooseStream(s){stream=s;document.querySelectorAll(".stream").forEach(b=>b.classList.toggle("active",b.dataset.stream===s));$("subjectHeading").textContent=s+" subjects";$("subjectList").innerHTML="";subjects[s].forEach(name=>{const b=document.createElement("button");b.className="subject";b.innerHTML="<strong>"+name+"</strong><small>"+(name==="Use of English"?"Compulsory UTME subject":"Select to practise")+"</small>";b.addEventListener("click",()=>{subject=name;document.querySelectorAll(".subject").forEach(x=>x.classList.remove("active"));b.classList.add("active");$("startBtn").disabled=false});$("subjectList").appendChild(b)});$("subjectPanel").classList.remove("hidden");$("quizPanel").classList.add("hidden");$("resultPanel").classList.add("hidden");}
+$("backBtn").onclick=()=>{$("subjectPanel").classList.add("hidden");document.querySelectorAll(".stream").forEach(b=>b.classList.remove("active"))};
+$("startBtn").onclick=()=>{questions=banks[subject]||[{q:"Practice questions for this subject are being prepared. Please choose another available subject for now.",o:["Return to subject list","Continue"],a:0,e:"More questions for this subject will be added in a future update."}];index=0;answers={};$("subjectPanel").classList.add("hidden");$("resultPanel").classList.add("hidden");$("quizPanel").classList.remove("hidden");render()};
+function render(){const q=questions[index];$("quizSubject").textContent=subject;$("counter").textContent="Question "+(index+1)+" of "+questions.length;$("bar").style.width=((index+1)/questions.length*100)+"%";$("questionText").textContent=q.q;$("options").innerHTML="";q.o.forEach((v,i)=>{const l=document.createElement("label");l.className="option";const inp=document.createElement("input");inp.type="radio";inp.name="answer";inp.checked=answers[index]===i;inp.onchange=()=>answers[index]=i;l.append(inp,document.createTextNode(v));$("options").append(l)});$("prevBtn").disabled=index===0;$("nextBtn").classList.toggle("hidden",index===questions.length-1);$("finishBtn").classList.toggle("hidden",index!==questions.length-1)}
+$("prevBtn").onclick=()=>{if(index>0){index--;render()}};$("nextBtn").onclick=()=>{if(index<questions.length-1){index++;render()}};$("finishBtn").onclick=finish;
+function finish(){let score=0;questions.forEach((q,i)=>{if(answers[i]===q.a)score++});$("quizPanel").classList.add("hidden");$("resultPanel").classList.remove("hidden");$("score").textContent=score+" / "+questions.length;$("feedback").textContent="You answered "+score+" correctly. Review the explanations and keep practising."}
+$("againBtn").onclick=()=>{ $("resultPanel").classList.add("hidden");$("subjectPanel").classList.remove("hidden");};
+</script>
+</body></html>
