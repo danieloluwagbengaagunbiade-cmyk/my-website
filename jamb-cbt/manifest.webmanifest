@@ -1,10 +1,19 @@
 {
   "name": "AD JAMB CBT Practice",
   "short_name": "AD JAMB CBT",
-  "description": "Free JAMB practice for Science, Arts and Commercial students.",
+  "description": "Free JAMB practice for Science, Arts and Commercial students. Works offline after installation.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait-primary",
   "background_color": "#f4f7fc",
-  "theme_color": "#102a56"
+  "theme_color": "#102a56",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
