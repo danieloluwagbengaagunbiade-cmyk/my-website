@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#102a56">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="description" content="Free JAMB UTME practice for Science, Arts and Commercial students.">
 <title>AD JAMB CBT Practice</title>
 <style>
@@ -114,5 +115,8 @@ function render(){const q=questions[index];$("quizSubject").textContent=subject;
 $("prevBtn").onclick=()=>{if(index>0){index--;render()}};$("nextBtn").onclick=()=>{if(index<questions.length-1){index++;render()}};$("finishBtn").onclick=finish;
 function finish(auto=false){if($("quizPanel").classList.contains("hidden"))return;clearInterval(timerHandle);let score=0;questions.forEach((q,i)=>{if(answers[i]===q.a)score++});$("quizPanel").classList.add("hidden");$("resultPanel").classList.remove("hidden");$("score").textContent=score+" / "+questions.length;$("feedback").textContent=(auto?"Time is up. ":"You submitted your practice. ")+"You answered "+score+" correctly out of "+questions.length+". Review each answer below."; $("reviewList").innerHTML=questions.map((q,i)=>{const chosen=answers[i];const your=chosen===undefined?"Not answered":q.o[chosen];return "<div class=\"review-item\"><strong>"+(i+1)+". "+q.q+"</strong><p class=\""+(chosen===q.a?"correct":"wrong")+"\">Your answer: "+your+"</p><p class=\"correct\">Correct answer: "+q.o[q.a]+"</p><small>"+q.e+"</small></div>"}).join("")}
 $("againBtn").onclick=()=>{ $("resultPanel").classList.add("hidden");$("subjectPanel").classList.remove("hidden");};
+</script>
+<script>
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(err => console.log("Offline setup:", err))); }
 </script>
 </body></html>
